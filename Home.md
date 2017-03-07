@@ -1,4 +1,4 @@
-Ok, there is one final task left. Please use our service www.cba.pl/en/ for it (registration is free) So let's say there are 4 
+**So let's say there are 4 **
 products in the internet shop, **apple for 0.3$, beer for 2$, water for 1$ and cheese for 3.74$**, stored in Mysql DB. Create a simple interface where i can do next required functions:
 - i can add/remove products to my virtual cart in any quantities
 - i can see my current cart status
